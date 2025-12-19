@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Postgres Analytics</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <h1>Data Entry (Postgres Version)</h1>
+    
+    <div>
+        <h3>Add User</h3>
+        <input id="u_name" placeholder="Name">
+        <input id="u_loc" placeholder="Location">
+        <input id="u_age" type="number" placeholder="Age">
+        <button onclick="addUser()">Save</button>
+    </div>
+
+    <div>
+        <h3>Record Action</h3>
+        <input id="i_uid" placeholder="User ID">
+        <input id="i_pid" placeholder="Product ID">
+        <select id="i_type">
+            <option value="view">View</option>
+            <option value="buy">Buy</option>
+        </select>
+        <button onclick="record()">Submit</button>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>

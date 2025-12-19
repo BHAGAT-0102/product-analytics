@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary  # PostgreSQL adapter
+python-dotenv
+pydantic
+alembic          # For DB migrations
+jinja2           # For HTML templates
